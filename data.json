@@ -59,7 +59,158 @@
       "semaine_prochaine": false
     }
   ],
-  "menus": {},
+  "menus": {
+    "2026-12-07": {
+      "entree": [],
+      "plat": [
+        "Escalope de porc sauce au thym",
+        "Pommes de terre dahl de lentilles vertes <span class=\"vege-tag\">Végé</span>"
+      ],
+      "accomp": [
+        "Lentilles mijotées vertes <span class=\"vege-tag\">Végé</span>",
+        "Jardinière de légumes <span class=\"vege-tag\">Végé</span>"
+      ],
+      "fromage": [
+        "Cantal",
+        "Pont l'évèque"
+      ],
+      "dessert": [
+        "Fruit de saison <span class=\"bio-tag\">BIO</span>"
+      ]
+    },
+    "2026-12-08": {
+      "entree": [],
+      "plat": [
+        "Escalope de porc sauce au thym",
+        "Pommes de terre dahl de lentilles vertes <span class=\"vege-tag\">Végé</span>"
+      ],
+      "accomp": [
+        "Jardinière de légumes",
+        "Lentilles mijotées vertes"
+      ],
+      "fromage": [
+        "Cantal",
+        "Pont l'évèque"
+      ],
+      "dessert": [
+        "Fruit de saison"
+      ]
+    },
+    "2026-12-10": {
+      "entree": [
+        "Soupe carotte, poireau, pomme de terre, navet et emmental râpé"
+      ],
+      "plat": [
+        "Roti de bœuf au jus",
+        "Omelette sauce tomate <span class=\"bio-tag\">BIO</span>"
+      ],
+      "accomp": [
+        "Carottes persillées",
+        "Pommes de terre lamelle vapeur"
+      ],
+      "fromage": [],
+      "dessert": [
+        "Fruit de saison"
+      ]
+    },
+    "2026-12-11": {
+      "entree": [],
+      "plat": [
+        "Riz korma patate douce edamame <span class=\"bio-tag\">BIO</span>"
+      ],
+      "accomp": [
+        "Riz sauce façon chili sin carne, haricots rouges <span class=\"bio-tag\">BIO</span>"
+      ],
+      "fromage": [
+        "Camembert",
+        "Tomme blanche"
+      ],
+      "dessert": [
+        "Gateau aux poires (UCP)",
+        "Barre bretonne",
+        "Fruit"
+      ]
+    },
+    "2026-12-14": {
+      "entree": [],
+      "plat": [
+        "Sauté de bœuf sauce caramel",
+        "Hoki sauce curry"
+      ],
+      "accomp": [
+        "Haricots verts persillés",
+        "Boulgour <span class=\"bio-tag\">BIO</span>"
+      ],
+      "fromage": [
+        "Coulommiers",
+        "Mimolette"
+      ],
+      "dessert": [
+        "Fruit de saison <span class=\"bio-tag\">BIO</span>"
+      ]
+    },
+    "2026-12-15": {
+      "entree": [
+        "Chou rouge vinaigrette",
+        "Panais rémoulade pomme"
+      ],
+      "plat": [
+        "Semoule sauce légumes tajine, pois chiche, raisin sec <span class=\"bio-tag\">BIO</span>",
+        "Boulettes sarrasin lentille sauce tomate <span class=\"vege-tag\">Végé</span>"
+      ],
+      "accomp": [
+        "Légumes tajine",
+        "Semoule <span class=\"bio-tag\">BIO</span>"
+      ],
+      "fromage": [
+        "Yaourt nature grecque sucré <span class=\"bio-tag\">BIO</span>",
+        "Yaourt nature grecque framboise"
+      ],
+      "dessert": [
+        "Fruit"
+      ]
+    },
+    "2026-12-17": {
+      "entree": [
+        "Apéritif : chips et jus de pomme",
+        "Rillettes aux deux saumons et pain navette",
+        "Soupe potiron noisette"
+      ],
+      "plat": [
+        "Rôti de dinde sauce aux marrons",
+        "Filet de limande sauce safranée"
+      ],
+      "accomp": [
+        "Purée de patate douce",
+        "Pommes de terre dauphine"
+      ],
+      "fromage": [],
+      "dessert": [
+        "Dessert festif",
+        "Clémentine et chocolat"
+      ]
+    },
+    "2026-12-18": {
+      "entree": [
+        "Salade coleslaw (carotte, chou blanc et mayonnaise)",
+        "Salade verte, mais et vinaigrette"
+      ],
+      "plat": [
+        "Nuggets de poulet et ketchup",
+        "Nuggets de blé et ketchup <span class=\"vege-tag\">Végé</span>"
+      ],
+      "accomp": [
+        "Ratatouille",
+        "Penne semi-complètes <span class=\"bio-tag\">BIO</span>"
+      ],
+      "fromage": [],
+      "dessert": [
+        "Purée pomme banane et galette pur beurre <span class=\"bio-tag\">BIO</span>",
+        "Purée pomme pêche et galette pur beurre <span class=\"bio-tag\">BIO</span>",
+        "Fruit"
+      ]
+    }
+  },
   "ticker": [
     {
       "texte": "🎭 Du lun 7/12 au ven 11/12 : Stages de 3ème",
