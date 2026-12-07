@@ -1,232 +1,11 @@
 {
   "semaine": {
-    "type": "B",
-    "periode": "16 au 20 novembre 2026",
+    "type": "A",
+    "periode": "7 au 11 décembre 2026",
     "auto": true,
     "ref_A": "2026-09-28"
   },
   "actus": [
-    {
-      "emoji": "⚽",
-      "tag": "Info",
-      "couleur": "red",
-      "texte": "Jeux de Société Allemand",
-      "detail": "Vendredi 12h40 - 13h25 - Salle Lucie Aubrac",
-      "date": "",
-      "image": "images/20261008_1513_Flyer_atelier_jeux_de_soci_t_-1.png",
-      "imagePosition": "50.0% 50.0%",
-      "imageScale": 0.6499999999999997,
-      "moment": "matin",
-      "debut": "2026-10-09",
-      "fin": "2026-11-20"
-    },
-    {
-      "emoji": "🎭",
-      "tag": "Agenda",
-      "couleur": "green",
-      "texte": "Sortie élèves de la Chorale - Le Roi Lion",
-      "detail": "Théâtre Mogador",
-      "date": "",
-      "debut": "2026-11-18",
-      "fin": "",
-      "moment": "après-midi",
-      "affiche_des": "",
-      "image": "images/20261117_0901_Capture.png",
-      "imagePosition": "50.0% 50.0%",
-      "imageScale": 1
-    },
-    {
-      "emoji": "📣",
-      "tag": "Agenda",
-      "couleur": "purple",
-      "texte": "Ecole Ouverte - Recherche de stage",
-      "detail": "Vous pouvez encore vous inscrire !!!",
-      "date": "",
-      "debut": "2026-11-18",
-      "fin": "",
-      "moment": "après-midi",
-      "affiche_des": "",
-      "image": "images/20261117_0907_Capture.png",
-      "imagePosition": "50.0% 50.0%",
-      "imageScale": 1
-    },
-    {
-      "emoji": "🚌",
-      "tag": "Agenda",
-      "couleur": "blue",
-      "texte": "Sortie 5B - La monnaie de Paris et Musée de l'orangerie",
-      "detail": "",
-      "date": "",
-      "debut": "2026-11-20",
-      "fin": "",
-      "moment": "",
-      "affiche_des": "",
-      "image": "images/20261117_0911_Capture.png",
-      "imagePosition": "50.0% 50.0%",
-      "imageScale": 1.2500000000000002
-    },
-    {
-      "emoji": "🚌",
-      "tag": "Agenda",
-      "couleur": "blue",
-      "texte": "Sortie 5B - La monnaie de Paris et Musée de l'orangerie",
-      "detail": "",
-      "date": "",
-      "debut": "2026-11-20",
-      "fin": "",
-      "moment": "",
-      "affiche_des": "",
-      "image": "images/20261117_0915_Capture.png",
-      "imagePosition": "50.0% 50.0%",
-      "imageScale": 1
-    },
-    {
-      "emoji": "🚌",
-      "tag": "Agenda",
-      "couleur": "orange",
-      "texte": "6B - Sortie à la BNF",
-      "detail": "BNF - Richelieu",
-      "date": "",
-      "debut": "2026-11-20",
-      "fin": "",
-      "moment": "matin",
-      "affiche_des": "",
-      "image": "images/20261117_0918_Capture.png",
-      "imagePosition": "50.0% 50.0%",
-      "imageScale": 1
-    },
-    {
-      "emoji": "🏫",
-      "tag": "Agenda",
-      "couleur": "red",
-      "texte": "3ème - Visite du Lycée Léonard de Vinci",
-      "detail": "Lycée Léonard de Vinci",
-      "date": "",
-      "debut": "2026-11-23",
-      "fin": "",
-      "moment": "matin",
-      "affiche_des": "",
-      "image": "images/20261117_0920_Capture.png",
-      "imagePosition": "50.0% 50.0%",
-      "imageScale": 1.2000000000000002
-    },
-    {
-      "emoji": "🏫",
-      "tag": "Agenda",
-      "couleur": "blue",
-      "texte": "Conseil d'administration",
-      "detail": "18h · Salle Lucie Aubrac",
-      "date": "",
-      "debut": "2026-11-24",
-      "fin": "",
-      "moment": "",
-      "affiche_des": "",
-      "image": "images/20261117_0922_Capture.png",
-      "imagePosition": "50.0% 50.0%",
-      "imageScale": 1
-    },
-    {
-      "emoji": "📅",
-      "tag": "Agenda",
-      "couleur": "blue",
-      "texte": "Arrêt des notes du Trimestre 1",
-      "detail": "",
-      "date": "",
-      "debut": "2026-11-25",
-      "fin": "",
-      "moment": "",
-      "affiche_des": ""
-    },
-    {
-      "emoji": "🎓",
-      "tag": "Agenda",
-      "couleur": "blue",
-      "texte": "Remise du DNB pour les lauréat du diplôme 2026",
-      "detail": "",
-      "date": "",
-      "debut": "2026-11-26",
-      "fin": "",
-      "moment": "après-midi",
-      "affiche_des": "",
-      "image": "images/20261117_0925_Capture.png",
-      "imagePosition": "50.0% 50.0%",
-      "imageScale": 1
-    },
-    {
-      "emoji": "🍽️",
-      "tag": "Agenda",
-      "couleur": "blue",
-      "texte": "Tablée des chefs",
-      "detail": "Refectoire",
-      "date": "",
-      "debut": "2026-11-26",
-      "fin": "",
-      "moment": "après-midi",
-      "affiche_des": "",
-      "image": "images/20261117_0926_Capture.png",
-      "imagePosition": "50.0% 50.0%",
-      "imageScale": 1
-    },
-    {
-      "emoji": "🏫",
-      "tag": "Agenda",
-      "couleur": "blue",
-      "texte": "Conseils de Classe - Trimestre 1",
-      "detail": "À partir de 17h · Salle Lucie Aubrac et Salle 01",
-      "date": "",
-      "debut": "2026-11-30",
-      "fin": "2026-12-03",
-      "moment": "après-midi",
-      "affiche_des": "",
-      "image": "images/20261117_0928_Capture.png",
-      "imagePosition": "50.0% 50.0%",
-      "imageScale": 1
-    },
-    {
-      "emoji": "🚌",
-      "tag": "Agenda",
-      "couleur": "blue",
-      "texte": "4A - Sortie Musée de l'orangerie + Musée du Louvre",
-      "detail": "Musée de l'Orangerie et Musée du Louvre",
-      "date": "",
-      "debut": "2026-12-04",
-      "fin": "",
-      "moment": "",
-      "affiche_des": "",
-      "image": "images/20261117_0931_Capture.png",
-      "imagePosition": "50.0% 50.0%",
-      "imageScale": 1
-    },
-    {
-      "emoji": "🚌",
-      "tag": "Agenda",
-      "couleur": "blue",
-      "texte": "4A - Sortie Musée de l'orangerie + Musée du Louvre",
-      "detail": "Musée de l'orangerie et musée du Louvre",
-      "date": "",
-      "debut": "2026-12-04",
-      "fin": "",
-      "moment": "",
-      "affiche_des": "",
-      "image": "images/20261117_0932_Capture.png",
-      "imagePosition": "50.0% 50.0%",
-      "imageScale": 1
-    },
-    {
-      "emoji": "📅",
-      "tag": "Agenda",
-      "couleur": "green",
-      "texte": "Cordées de la réussite - Visite du Salon européen de l'éducation",
-      "detail": "",
-      "date": "",
-      "debut": "2026-12-04",
-      "fin": "",
-      "moment": "matin",
-      "affiche_des": "",
-      "image": "images/20261117_0934_Capture.png",
-      "imagePosition": "50.0% 50.0%",
-      "imageScale": 1
-    },
     {
       "emoji": "🏫",
       "tag": "Agenda",
@@ -260,136 +39,6 @@
   ],
   "agenda": [
     {
-      "debut": "2026-11-18",
-      "fin": "",
-      "moment": "après-midi",
-      "couleur": "purple",
-      "nom": "Ecole Ouverte - Recherche de stage",
-      "lieu": "",
-      "label": "Mer 18/11 après-midi",
-      "semaine_prochaine": false
-    },
-    {
-      "debut": "2026-11-18",
-      "fin": "",
-      "moment": "après-midi",
-      "couleur": "green",
-      "nom": "Sortie élèves de la Chorale - Le Roi Lion",
-      "lieu": "Théâtre Mogador",
-      "label": "Mer 18/11 après-midi",
-      "semaine_prochaine": false
-    },
-    {
-      "debut": "2026-11-20",
-      "fin": "",
-      "moment": "",
-      "couleur": "blue",
-      "nom": "Sortie 5B - La monnaie de Paris et Musée de l'orangerie",
-      "lieu": "",
-      "label": "Ven 20/11",
-      "semaine_prochaine": false
-    },
-    {
-      "debut": "2026-11-20",
-      "fin": "",
-      "moment": "matin",
-      "couleur": "orange",
-      "nom": "6B - Sortie à la BNF",
-      "lieu": "BNF - Richelieu",
-      "label": "Ven 20/11 matin",
-      "semaine_prochaine": false
-    },
-    {
-      "debut": "2026-11-23",
-      "fin": "",
-      "moment": "matin",
-      "couleur": "red",
-      "nom": "3ème - Visite du Lycée Léonard de Vinci",
-      "lieu": "Lycée Léonard de Vinci",
-      "label": "Lun 23/11 matin",
-      "semaine_prochaine": true
-    },
-    {
-      "debut": "2026-11-24",
-      "fin": "",
-      "moment": "18h",
-      "couleur": "blue",
-      "nom": "Conseil d'administration",
-      "lieu": "Salle Lucie Aubrac",
-      "label": "Mar 24/11 18h",
-      "semaine_prochaine": true
-    },
-    {
-      "debut": "2026-11-25",
-      "fin": "",
-      "moment": "",
-      "couleur": "blue",
-      "nom": "Arrêt des notes du Trimestre 1",
-      "lieu": "",
-      "label": "Mer 25/11",
-      "semaine_prochaine": true
-    },
-    {
-      "debut": "2026-11-26",
-      "fin": "",
-      "moment": "après-midi",
-      "couleur": "blue",
-      "nom": "Tablée des chefs",
-      "lieu": "Refectoire",
-      "label": "Jeu 26/11 après-midi",
-      "semaine_prochaine": true
-    },
-    {
-      "debut": "2026-11-26",
-      "fin": "",
-      "moment": "18h30",
-      "couleur": "blue",
-      "nom": "Remise du DNB pour les lauréat du diplôme 2026",
-      "lieu": "",
-      "label": "Jeu 26/11 18h30",
-      "semaine_prochaine": true
-    },
-    {
-      "debut": "2026-11-30",
-      "fin": "",
-      "moment": "après-midi",
-      "couleur": "blue",
-      "nom": "3A - Projet IRCAM",
-      "lieu": "",
-      "label": "Lun 30/11 après-midi",
-      "semaine_prochaine": false
-    },
-    {
-      "debut": "2026-11-30",
-      "fin": "2026-12-03",
-      "moment": "À partir de 17h",
-      "couleur": "blue",
-      "nom": "Conseils de Classe - Trimestre 1",
-      "lieu": "Salle Lucie Aubrac et Salle 01",
-      "label": "Du lun 30/11 au jeu 3/12 À partir de 17h",
-      "semaine_prochaine": false
-    },
-    {
-      "debut": "2026-12-04",
-      "fin": "",
-      "moment": "",
-      "couleur": "blue",
-      "nom": "4A - Sortie Musée de l'orangerie + Musée du Louvre",
-      "lieu": "",
-      "label": "Ven 4/12",
-      "semaine_prochaine": false
-    },
-    {
-      "debut": "2026-12-04",
-      "fin": "",
-      "moment": "matin",
-      "couleur": "green",
-      "nom": "Cordées de la réussite - Visite du Salon européen de l'éducation",
-      "lieu": "",
-      "label": "Ven 4/12 matin",
-      "semaine_prochaine": false
-    },
-    {
       "debut": "2026-12-07",
       "fin": "2026-12-11",
       "moment": "",
@@ -412,10 +61,6 @@
   ],
   "menus": {},
   "ticker": [
-    {
-      "texte": "📅 Du lun 30/11 au jeu 3/12 À partir de 17h : Conseils de Classe - Trimestre 1 — Salle Lucie Aubrac et Salle 01",
-      "fin": "2026-12-03"
-    },
     {
       "texte": "🎭 Du lun 7/12 au ven 11/12 : Stages de 3ème",
       "fin": "2026-12-11"
@@ -446,6 +91,21 @@
   "plein_ecran": {
     "actif": true,
     "intervalle": 2,
-    "items": []
+    "items": [
+      {
+        "type": "texte",
+        "titre": "IMPORTANTConfirmations d'inscription DNB",
+        "texte": "AUX PARENTS D'ÉLÈVES DE 3EME :\nMerci de passer au secrétariat ou au bureau de M. Marchal afin de signer les confirmations d'inscription au DNB pour votre enfant",
+        "defilant": false,
+        "duree": 120,
+        "taille": "panneau",
+        "actif": true,
+        "permanent": true,
+        "debut": "2026-12-08",
+        "fin": "2026-12-08",
+        "heure_debut": "15:30",
+        "heure_fin": "20:00"
+      }
+    ]
   }
 }
