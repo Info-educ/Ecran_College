@@ -1,136 +1,113 @@
 {
   "semaine": {
-    "type": "A",
-    "periode": "7 au 11 décembre 2026",
+    "type": "B",
+    "periode": "14 au 18 décembre 2026",
     "auto": true,
     "ref_A": "2026-09-28"
   },
   "actus": [
     {
-      "emoji": "🏫",
-      "tag": "Agenda",
-      "couleur": "orange",
-      "texte": "Remise des bulletins",
+      "emoji": "🎭",
+      "tag": "Info",
+      "couleur": "blue",
+      "texte": "3D - Ecole Ouverte",
       "detail": "",
       "date": "",
-      "debut": "2026-12-08",
-      "fin": "",
+      "image": "images/20261214_0827_Capture.png",
+      "imagePosition": "50.0% 50.0%",
+      "imageScale": 1,
+      "debut": "2026-12-16",
+      "moment": "après-midi"
+    },
+    {
+      "emoji": "🤝",
+      "tag": "Agenda",
+      "couleur": "green",
+      "texte": "6ème - Intervention APM",
+      "detail": "",
+      "date": "",
+      "debut": "2026-12-14",
+      "fin": "2026-12-18",
       "moment": "après-midi",
       "affiche_des": "",
-      "image": "images/20261117_0937_Capture.png",
+      "image": "images/20261214_0831_Capture.png",
       "imagePosition": "50.0% 50.0%",
       "imageScale": 1
     },
     {
       "emoji": "📅",
       "tag": "Agenda",
-      "couleur": "purple",
-      "texte": "Stages de 3ème",
+      "couleur": "orange",
+      "texte": "Tablée des chefs",
       "detail": "",
       "date": "",
-      "debut": "2026-12-07",
-      "fin": "2026-12-11",
+      "debut": "2026-12-17",
+      "fin": "",
+      "moment": "après-midi",
+      "affiche_des": "",
+      "image": "images/20261214_0833_Capture.png",
+      "imagePosition": "50.0% 50.0%",
+      "imageScale": 1
+    },
+    {
+      "emoji": "🌟",
+      "tag": "Agenda",
+      "couleur": "orange",
+      "texte": "Vacances de Noël",
+      "detail": "",
+      "date": "",
+      "debut": "2026-12-18",
+      "fin": "",
       "moment": "",
       "affiche_des": "",
-      "image": "images/20261117_0938_Capture.png",
+      "image": "images/20261214_0837_Capture.png",
       "imagePosition": "50.0% 50.0%",
       "imageScale": 1
     }
   ],
   "agenda": [
     {
-      "debut": "2026-12-07",
-      "fin": "2026-12-11",
-      "moment": "",
-      "couleur": "purple",
-      "nom": "Stages de 3ème",
+      "debut": "2026-12-14",
+      "fin": "2026-12-18",
+      "moment": "après-midi",
+      "couleur": "green",
+      "nom": "6ème - Intervention APM",
       "lieu": "",
-      "label": "Du lun 7/12 au ven 11/12",
+      "label": "Du lun 14/12 au ven 18/12 après-midi",
       "semaine_prochaine": false
     },
     {
-      "debut": "2026-12-08",
+      "debut": "2026-12-16",
       "fin": "",
       "moment": "après-midi",
       "couleur": "blue",
-      "nom": "Remise des bulletins",
+      "nom": "3D - Ecole ouverte",
       "lieu": "",
-      "label": "Mar 8/12 après-midi",
+      "label": "Mer 16/12 après-midi",
+      "semaine_prochaine": false
+    },
+    {
+      "debut": "2026-12-17",
+      "fin": "",
+      "moment": "après-midi",
+      "couleur": "orange",
+      "nom": "Tablée des chefs",
+      "lieu": "",
+      "label": "Jeu 17/12 après-midi",
+      "semaine_prochaine": false
+    },
+    {
+      "debut": "2026-12-18",
+      "fin": "",
+      "moment": "",
+      "couleur": "orange",
+      "nom": "Vacances de Noël",
+      "lieu": "",
+      "label": "Ven 18/12",
       "semaine_prochaine": false
     }
   ],
   "menus": {
-    "2026-12-07": {
-      "entree": [],
-      "plat": [
-        "Escalope de porc sauce au thym",
-        "Pommes de terre dahl de lentilles vertes <span class=\"vege-tag\">Végé</span>"
-      ],
-      "accomp": [
-        "Lentilles mijotées vertes <span class=\"vege-tag\">Végé</span>",
-        "Jardinière de légumes <span class=\"vege-tag\">Végé</span>"
-      ],
-      "fromage": [
-        "Cantal",
-        "Pont l'évèque"
-      ],
-      "dessert": [
-        "Fruit de saison <span class=\"bio-tag\">BIO</span>"
-      ]
-    },
-    "2026-12-08": {
-      "entree": [],
-      "plat": [
-        "Escalope de porc sauce au thym",
-        "Pommes de terre dahl de lentilles vertes <span class=\"vege-tag\">Végé</span>"
-      ],
-      "accomp": [
-        "Jardinière de légumes",
-        "Lentilles mijotées vertes"
-      ],
-      "fromage": [
-        "Cantal",
-        "Pont l'évèque"
-      ],
-      "dessert": [
-        "Fruit de saison"
-      ]
-    },
-    "2026-12-10": {
-      "entree": [
-        "Soupe carotte, poireau, pomme de terre, navet et emmental râpé"
-      ],
-      "plat": [
-        "Roti de bœuf au jus",
-        "Omelette sauce tomate <span class=\"bio-tag\">BIO</span>"
-      ],
-      "accomp": [
-        "Carottes persillées",
-        "Pommes de terre lamelle vapeur"
-      ],
-      "fromage": [],
-      "dessert": [
-        "Fruit de saison"
-      ]
-    },
-    "2026-12-11": {
-      "entree": [],
-      "plat": [
-        "Riz korma patate douce edamame <span class=\"bio-tag\">BIO</span>"
-      ],
-      "accomp": [
-        "Riz sauce façon chili sin carne, haricots rouges <span class=\"bio-tag\">BIO</span>"
-      ],
-      "fromage": [
-        "Camembert",
-        "Tomme blanche"
-      ],
-      "dessert": [
-        "Gateau aux poires (UCP)",
-        "Barre bretonne",
-        "Fruit"
-      ]
-    },
     "2026-12-14": {
       "entree": [],
       "plat": [
@@ -211,12 +188,7 @@
       ]
     }
   },
-  "ticker": [
-    {
-      "texte": "🎭 Du lun 7/12 au ven 11/12 : Stages de 3ème",
-      "fin": "2026-12-11"
-    }
-  ],
+  "ticker": [],
   "citations": [
     {
       "texte": "Les maitres d'école sont les jardiniers en intelligences humaines",
@@ -256,6 +228,21 @@
         "fin": "2026-12-08",
         "heure_debut": "15:30",
         "heure_fin": "20:00"
+      },
+      {
+        "type": "image",
+        "src": "images/20261214_0841_fs_Capture.png",
+        "titre": "",
+        "detail": "",
+        "cadrage": "contain",
+        "duree": 15,
+        "taille": "panneau",
+        "actif": true,
+        "permanent": false,
+        "debut": "2026-12-18",
+        "fin": "2026-12-18",
+        "heure_debut": "07:45",
+        "heure_fin": "17:45"
       }
     ]
   }
