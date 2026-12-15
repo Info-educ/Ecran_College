@@ -63,6 +63,32 @@
       "image": "images/20261214_0837_Capture.png",
       "imagePosition": "50.0% 50.0%",
       "imageScale": 1
+    },
+    {
+      "emoji": "📚",
+      "tag": "Info",
+      "couleur": "orange",
+      "texte": "En vacances, je lis aussi 4-3",
+      "detail": "Propositions de lecture de vacances 4ème et 3ème",
+      "date": "",
+      "image": "images/20261215_1658_Capture4.png",
+      "imagePosition": "50.0% 50.0%",
+      "imageScale": 0.7499999999999998,
+      "debut": "2026-12-15",
+      "fin": "2026-12-31"
+    },
+    {
+      "emoji": "📚",
+      "tag": "Info",
+      "couleur": "purple",
+      "texte": "En vacances, je lis aussi 6-5",
+      "detail": "Propositions de lecture de vacances 6ème et 5ème",
+      "date": "",
+      "image": "images/20261215_1659_Capture6.png",
+      "imagePosition": "50.0% 50.0%",
+      "imageScale": 0.7499999999999998,
+      "debut": "2026-12-15",
+      "fin": "2026-12-31"
     }
   ],
   "agenda": [
