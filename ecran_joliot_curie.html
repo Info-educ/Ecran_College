@@ -731,35 +731,56 @@ function setText(id, val) {
 var JOURS = ['Dimanche','Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi'];
 var MOIS  = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
 
-/* ── CORRECTION HORLOGE MAGICINFO ──────────────────────────────────────
-   Le poste MagicInfo reste à l'heure d'hiver toute l'année. La correction
-   été/hiver est désormais calculée automatiquement (dernier dimanche de
-   mars → dernier dimanche d'octobre) : plus rien à modifier deux fois par an.
-     - HEURE_ETE_MODE  : 'auto' (défaut). En cas de souci ponctuel, forcer
-                         'ete' ou 'hiver'.
-     - AVANCE_ECOLE_MS : décalage fixe propre au poste MagicInfo du collège.
+/* ── HORLOGE FIABLE (heure de Paris) ───────────────────────────────────
+   Le poste MagicInfo n'est pas fiable (fuseau et horloge parfois faux).
+   On ne s'appuie donc PLUS sur son fuseau horaire :
+     1. L'heure UTC exacte est lue dans l'en-tête HTTP « Date » renvoyé par
+        le serveur à chaque chargement de data.json / meteo.json
+        (resynchronisation automatique toutes les 3 min).
+     2. L'heure de Paris est calculée à partir de cet UTC, avec la règle
+        européenne (dernier dimanche de mars 01h UTC → dernier dimanche
+        d'octobre 01h UTC) : changement d'heure géré sans rien toucher.
+     3. Sans réseau, on retombe sur l'horloge du poste (+ correction).
+   Réglages d'urgence :
+     - HEURE_ETE_MODE : 'auto' (défaut) | 'ete' | 'hiver'
+     - DECALAGE_MANUEL_MS : correction fine en millisecondes (0 par défaut)
    ──────────────────────────────────────────────────────────────────────── */
-var HEURE_ETE_MODE  = 'auto';  /* 'auto' | 'ete' | 'hiver' */
-var AVANCE_ECOLE_MS = 60000;   /* 1 min — décalage fixe du poste */
+var HEURE_ETE_MODE     = 'auto';  /* 'auto' | 'ete' | 'hiver' */
+var DECALAGE_MANUEL_MS = 0;       /* ex : 60000 = +1 minute */
+var DELTA_SERVEUR_MS   = 0;       /* serveur UTC − horloge du poste (calculé) */
+var HORLOGE_SYNC       = false;   /* true dès qu'une synchro serveur a réussi */
 
-function dernierDimanche(annee, mois) {
-  var d = new Date(annee, mois + 1, 0, 12, 0, 0);   /* dernier jour du mois */
-  d.setDate(d.getDate() - d.getDay());
-  return d;
+function dernierDimancheUTC(annee, mois) {
+  var d = new Date(Date.UTC(annee, mois + 1, 0, 1, 0, 0));  /* dernier jour du mois, 01h UTC */
+  return d.getTime() - d.getUTCDay() * 86400000;
 }
-function estHeureEte(brut) {
+function estHeureEteUTC(utcMs) {
   if (HEURE_ETE_MODE === 'ete')   return true;
   if (HEURE_ETE_MODE === 'hiver') return false;
-  var y = brut.getFullYear();
-  var debut = dernierDimanche(y, 2); debut.setHours(2, 0, 0, 0);
-  var fin   = dernierDimanche(y, 9); fin.setHours(2, 0, 0, 0);   /* 3h été = 2h hiver */
-  return brut.getTime() >= debut.getTime() && brut.getTime() < fin.getTime();
+  var y = new Date(utcMs).getUTCFullYear();
+  return utcMs >= dernierDimancheUTC(y, 2) && utcMs < dernierDimancheUTC(y, 9);
 }
-function clockOffsetMs() {
-  return (estHeureEte(new Date()) ? 3600000 : 0) + AVANCE_ECOLE_MS;
+/* Appelée après chaque réponse HTTP réussie : recale l'horloge sur le serveur */
+function syncHorloge(xhr, t0) {
+  try {
+    var h = xhr.getResponseHeader('Date');
+    if (!h) return;
+    var srv = new Date(h).getTime();
+    if (isNaN(srv)) return;
+    var t1 = new Date().getTime();
+    DELTA_SERVEUR_MS = (srv + (t1 - t0) / 2) - t1;   /* compense la latence */
+    HORLOGE_SYNC = true;
+    updateClock();
+  } catch (e) {}
 }
-/* Heure corrigée, utilisée partout (horloge, menus, agenda, carrousel…) */
-function ecranNow() { return new Date(new Date().getTime() + clockOffsetMs()); }
+/* Heure de Paris, renvoyée sous forme de Date dont les getHours()/getDate()…
+   affichent l'heure murale de Paris — le reste du code n'a pas à changer. */
+function ecranNow() {
+  var utcMs = new Date().getTime() + DELTA_SERVEUR_MS + DECALAGE_MANUEL_MS;
+  var p = new Date(utcMs + (estHeureEteUTC(utcMs) ? 7200000 : 3600000));
+  return new Date(p.getUTCFullYear(), p.getUTCMonth(), p.getUTCDate(),
+                  p.getUTCHours(), p.getUTCMinutes(), p.getUTCSeconds(), p.getUTCMilliseconds());
+}
 
 /* ── DATES (clés AAAA-MM-JJ) ── */
 function keyOf(d) { return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()); }
@@ -1639,7 +1660,8 @@ function reapplyLastData() {
 }
 
 function loadData() {
-  var url = 'data.json?t=' + new Date().getTime();
+  var t0  = new Date().getTime();
+  var url = 'data.json?t=' + t0;
   var xhr = new XMLHttpRequest();
   xhr.open('GET', url, true);
   xhr.timeout = 15000;
@@ -1647,6 +1669,7 @@ function loadData() {
   xhr.onreadystatechange = function() {
     if (xhr.readyState !== 4) return;
     if (xhr.status === 200) {
+      syncHorloge(xhr, t0);
       try {
         var d = JSON.parse(xhr.responseText);
         LAST_DATA = d;
@@ -2070,7 +2093,8 @@ function scheduleMeteoRetry() {
 
 function fetchMeteo() {
   /* Fichier JSON statique mis à jour par GitHub Action toutes les 30 min */
-  var url = 'meteo.json?t=' + new Date().getTime(); /* cache-busting */
+  var t0  = new Date().getTime();
+  var url = 'meteo.json?t=' + t0; /* cache-busting */
 
   var xhr = new XMLHttpRequest();
   xhr.open('GET', url, true);
@@ -2079,6 +2103,7 @@ function fetchMeteo() {
   xhr.onreadystatechange = function() {
     if (xhr.readyState !== 4) return;
     if (xhr.status === 200) {
+      if (!HORLOGE_SYNC) syncHorloge(xhr, t0);
       try {
         var d = JSON.parse(xhr.responseText);
         var tempNow  = Math.round(d.current_weather.temperature);
@@ -2097,7 +2122,7 @@ function fetchMeteo() {
         var tmax1  = Math.round(d.daily.temperature_2m_max[1]);
         var tmin1  = Math.round(d.daily.temperature_2m_min[1]);
         var joursC = ['Dim.','Lun.','Mar.','Mer.','Jeu.','Ven.','Sam.'];
-        var demain = new Date();
+        var demain = ecranNow();
         demain.setDate(demain.getDate() + 1);
 
         setText('demain-label',    'Demain \u2014 ' + joursC[demain.getDay()]);
